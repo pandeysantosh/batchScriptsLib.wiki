@@ -1,0 +1,1 @@
+This is a script to export and import bookmarks and clear cache from the browser Google Chrome.
